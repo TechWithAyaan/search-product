@@ -110,6 +110,7 @@ let rMenu = (category) => {
          </div>
        `;
     });
+  
   menuContainer.innerHTML = filterItem;
 };
 function searchHandler(){
@@ -150,28 +151,28 @@ shakebtn.addEventListener("click", () => rMenu("shake"));
 stBtn.addEventListener("click",() => searchHandler())
 
 
-// let returnItem = menu.map((item) => {
-//  return `
-//       <div class="card">
-//               <div class="left">
-//                 <img
-//                   src="${item.img}"
-//                   alt="food pic"
-//                   class="food-img"
-//                 />
-//               </div>
-//               <div class="right">
-//                 <div class="text-pr">
-//                   <h2 class="food-name">${item.name}</h2>
-//                   <h3 class="food-price">${item.price}</h3>
-//                 </div>
-//                 <p class="despcri">
-//             ${item.despcription}
-//                 </p>
-//               </div>
-//             </div>
-//     `
-//     console.log(returnItem)
+let returnItem = menu.map((item) => {
+ return `
+      <div class="card">
+              <div class="left">
+                <img
+                  src="${item.img}"
+                  alt="food pic"
+                  class="food-img"
+                />
+              </div>
+              <div class="right">
+                <div class="text-pr">
+                  <h2 class="food-name">${item.name}</h2>
+                  <h3 class="food-price">${item.price}</h3>
+                </div>
+                <p class="despcri">
+            ${item.despcription}
+                </p>
+              </div>
+            </div>
+    `
+    console.log(returnItem)
 
-// })
-// menuContainer.innerHTML = returnItem.join('')
+})
+menuContainer.innerHTML = returnItem.join('')
